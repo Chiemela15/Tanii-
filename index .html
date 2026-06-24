@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Birthday Tanitoluwa ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3, #fad0c4);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 70px 20px;
+    }
+
+    h1 { font-size: 3em; margin-bottom: 10px; }
+    h2 { font-weight: normal; opacity: 0.9; }
+
+    .card {
+        margin-top: 30px;
+        background: rgba(255,255,255,0.15);
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 750px;
+        margin-left: auto;
+        margin-right: auto;
+        backdrop-filter: blur(10px);
+    }
+
+    p {
+        font-size: 1.2em;
+        line-height: 1.7;
+    }
+
+    .highlight {
+        font-size: 1.4em;
+        font-weight: bold;
+    }
+
+    .love {
+        font-size: 2.2em;
+        margin-top: 20px;
+        animation: pulse 1.5s infinite;
+    }
+
+    button {
+        margin-top: 15px;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 25px;
+        background: #ff4d6d;
+        color: white;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    @keyframes pulse {
+        0% {transform: scale(1);}
+        50% {transform: scale(1.2);}
+        100% {transform: scale(1);}
+    }
+
+    .heart {
+        position: fixed;
+        color: #ff4d6d;
+        font-size: 20px;
+        animation: floatUp 6s linear infinite;
+        top: 100%;
+    }
+
+    @keyframes floatUp {
+        0% {transform: translateY(0); opacity: 1;}
+        100% {transform: translateY(-110vh); opacity: 0;}
+    }
+
+    .music-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 999;
+    }
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_d0b5a3c4a6.mp3?filename=soft-piano-ambient-110397.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-btn">
+    <button onclick="toggleMusic()">▶ Play Music</button>
+</div>
+
+<div class="container">
+    <h1>Happy Birthday Tanitoluwa ❤️</h1>
+    <h2>My beautiful “Ireti” 💕</h2>
+
+    <div class="card">
+
+        <p>Today I celebrate you… 27 years of beauty, grace, strength, and growth.</p>
+
+        <p>You are hardworking, kind, ambitious, intelligent, supportive, funny, and God-fearing — and I admire you deeply.</p>
+
+        <p>Even in this season, I see your greatness. This is not your limit — it is your beginning of something greater.</p>
+
+        <p class="highlight">I pray for your career success, a high-paying opportunity, peace of mind, financial growth, and perfect health.</p>
+
+        <p>And I hope happiness finds you and never leaves you.</p>
+
+        <p class="love">I love you, Ireti ❤️</p>
+
+        <button onclick="showSurprise()">Click for Love 💌</button>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("bgMusic");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        event.target.innerText = "⏸ Pause Music";
+    } else {
+        music.pause();
+        event.target.innerText = "▶ Play Music";
+    }
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 250);
+
+function showSurprise() {
+    alert("Tanitoluwa ❤️\n\nYou are deeply loved, always cherished, and forever appreciated.\nHappy Birthday my Ireti 💕");
+}
+</script>
+
+</body>
+</html>
